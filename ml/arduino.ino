@@ -11,8 +11,7 @@
 #include <WiFiUdp.h>
 
 // =================== CONFIG ===================
-const char* WIFI_SSID = "Morol_Brothers";
-const char* WIFI_PASSWORD = "Asdfqwer1234;";
+#include "secrets.h"  // WIFI_SSID, WIFI_PASSWORD: copy secrets.example.h to secrets.h
 const char* API_HOST = "192.168.0.112";
 const int   API_PORT = 8080;
 const char* API_PATH = "/api/readings";

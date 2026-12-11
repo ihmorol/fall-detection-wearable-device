@@ -8,3 +8,5 @@ dashboard/.env
 *.env
 server/.env
 
+# Firmware Wi-Fi credentials
+secrets.h
